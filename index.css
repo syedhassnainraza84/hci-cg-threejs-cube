@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(170deg, #e6f7ff 0%, #b8f0ec 38%, #0a4a61 100%);
+  margin: 0;
+  overflow: hidden;
+  font-family: "Manrope", sans-serif;
+}
+
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
